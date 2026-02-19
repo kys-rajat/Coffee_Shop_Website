@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - Velvet Brew</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-coffee me-2"></i>Velvet Brew
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="menu.html">Menu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="gallery.html">Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active position-relative" href="cart.html">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span class="cart-counter" id="cartCounter">0</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="page-header">
+        <div class="container text-center text-white">
+            <h1 class="display-4 fw-bold">Our Menu</h1>
+            <p class="lead">Discover Your Perfect Coffee</p>
+        </div>
+    </section>
+
+    <section class="py-5">
+        <div class="container">
+            <div class="menu-category mb-5">
+                <h2 class="section-title mb-4">Espresso Drinks</h2>
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="menu-card">
+                            <img src="https://tse1.mm.bing.net/th/id/OIP.Xh86Oe5zxuR6BDSnQhOQPAHaEK?pid=Api&P=0&h=180" alt="Espresso" class="card-img-top">
+                            <div class="card-body">
+                                <h5 class="card-title">Classic Espresso</h5>
+                                <p class="card-text text-muted">Rich, bold, and perfectly extracted single shot of pure espresso.</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price">$3.50</span>
+                                    <button class="btn btn-primary add-to-cart" data-item="Classic Espresso" data-price="3.50">
+                                        <i class="fas fa-cart-plus"></i> Add to Cart
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="menu-card">
+                            <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Cappuccino" class="card-img-top">
+                            <div class="card-body">
+                                <h5 class="card-title">Velvet Cappuccino</h5>
+                                <p class="card-text text-muted">Espresso with steamed milk and velvety microfoam, dusted with cocoa.</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price">$4.50</span>
+                                    <button class="btn btn-primary add-to-cart" data-item="Velvet Cappuccino" data-price="4.50">
+                                        <i class="fas fa-cart-plus"></i> Add to Cart
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="menu-card">
+                            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Latte" class="card-img-top">
+                            <div class="card-body">
+                                <h5 class="card-title">Smooth Latte</h5>
+                                <p class="card-text text-muted">Espresso with steamed milk and a light layer of foam.</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price">$5.25</span>
+                                    <button class="btn btn-primary add-to-cart" data-item="Smooth Latte" data-price="5.25">
+                                        <i class="fas fa-cart-plus"></i> Add to Cart
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-category mb-5">
+                <h2 class="section-title mb-4">Specialty Drinks</h2>
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="menu-card">
+                            <img src="https://tse3.mm.bing.net/th/id/OIP.tosseXTpvkcJY8uCZ8p30wHaDv?pid=Api&P=0&h=180" alt="Caramel Macchiato" class="card-img-top">
+                            <div class="card-body">
+                                <h5 class="card-title">Caramel Macchiato</h5>
+                                <p class="card-text text-muted">Vanilla syrup, steamed milk, espresso shots, and caramel drizzle.</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price">$5.75</span>
+                                    <button class="btn btn-primary add-to-cart" data-item="Caramel Macchiato" data-price="5.75">
+                                        <i class="fas fa-cart-plus"></i> Add to Cart
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="menu-card" >
+                            <img src="https://static.vecteezy.com/system/resources/previews/043/345/503/large_2x/delightful-mocha-on-transparent-background-png.png" alt="Mocha" class="card-img-top" >
+                            <div class="card-body">
+                                <h5 class="card-title">Chocolate Mocha</h5> 
+                                <p class="card-text text-muted">Espresso, steamed milk, chocolate syrup, and whipped cream.</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price">$5.50</span>
+                                    <button class="btn btn-primary add-to-cart" data-item="Chocolate Mocha" data-price="5.50">
+                                        <i class="fas fa-cart-plus"></i> Add to Cart
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="menu-card">
+                            <img src="https://tse1.mm.bing.net/th/id/OIP.55Nxtiy7YWTFdYiCiYq4swHaEK?pid=Api&P=0&h=180" alt="Vanilla Latte" class="card-img-top">
+                            <div class="card-body">
+                                <h5 class="card-title">Vanilla Latte</h5>
+                                <p class="card-text text-muted">Smooth latte with vanilla syrup and a touch of sweetness.</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price">$5.25</span>
+                                    <button class="btn btn-primary add-to-cart" data-item="Vanilla Latte" data-price="5.25">
+                                        <i class="fas fa-cart-plus"></i> Add to Cart
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-category mb-5">
+                <h2 class="section-title mb-4">Cold Drinks</h2>
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="menu-card">
+                            <img src="https://tse4.mm.bing.net/th/id/OIP.MPKKM7PuLUoDR0Lni-qEFAHaEJ?pid=Api&P=0&h=180" alt="Iced Coffee" class="card-img-top">
+                            <div class="card-body">
+                                <h5 class="card-title">Iced Coffee</h5>
+                                <p class="card-text text-muted">Chilled coffee over ice with your choice of milk and sweetener.</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price">$4.25</span>
+                                    <button class="btn btn-primary add-to-cart" data-item="Iced Coffee" data-price="4.25">
+                                        <i class="fas fa-cart-plus"></i> Add to Cart
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="menu-card">
+                            <img src="https://thomasthailand.co/wp-content/uploads/2020/10/ThomasTemplate_v.3_25-09_salisa_V1cover_web.jpg" alt="Cold Brew" class="card-img-top">
+                            <div class="card-body">
+                                <h5 class="card-title">Cold Brew</h5>
+                                <p class="card-text text-muted">Slow-steeped for 24 hours, smooth and rich coffee concentrate.</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price">$4.75</span>
+                                    <button class="btn btn-primary add-to-cart" data-item="Cold Brew" data-price="4.75">
+                                        <i class="fas fa-cart-plus"></i> Add to Cart
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="menu-card">
+                            <img src="https://tse1.mm.bing.net/th/id/OIP.46QV-DG_SYnYwq-j9UJgcwHaD4?pid=Api&P=0&h=180" alt="Frappuccino" class="card-img-top">
+                            <div class="card-body">
+                                <h5 class="card-title">Coffee Frappuccino</h5>
+                                <p class="card-text text-muted">Blended coffee with ice, milk, and your choice of syrup.</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price">$6.25</span>
+                                    <button class="btn btn-primary add-to-cart" data-item="Coffee Frappuccino" data-price="6.25">
+                                        <i class="fas fa-cart-plus"></i> Add to Cart
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-category">
+                <h2 class="section-title mb-4">Non-Coffee Beverages</h2>
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="menu-card">
+                            <img src="https://tse2.mm.bing.net/th/id/OIP.WVZB-6qYaVj1rwkfTmz08gHaE7?pid=Api&P=0&h=180" alt="Hot Chocolate" class="card-img-top">
+                            <div class="card-body">
+                                <h5 class="card-title">Hot Chocolate</h5>
+                                <p class="card-text text-muted">Rich chocolate steamed with milk, topped with whipped cream.</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price">$4.00</span>
+                                    <button class="btn btn-primary add-to-cart" data-item="Hot Chocolate" data-price="4.00">
+                                        <i class="fas fa-cart-plus"></i> Add to Cart
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="menu-card">
+                            <img src="https://www.recipetocook.co.uk/wp-content/uploads/2024/04/chai-latte-tea-recipe.jpg" alt="Chai Latte" class="card-img-top">
+                            <div class="card-body">
+                                <h5 class="card-title">Chai Latte</h5>
+                                <p class="card-text text-muted">Spiced black tea steamed with milk and honey.</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price">$4.75</span>
+                                    <button class="btn btn-primary add-to-cart" data-item="Chai Latte" data-price="4.75">
+                                        <i class="fas fa-cart-plus"></i> Add to Cart
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="menu-card">
+                            <img src="https://images.squarespace-cdn.com/content/v1/62f1cb15a2cb083186ccd6d1/1664120123900-4XVH0FNSGWIDCGSPJS6H/orange-juice-coffee-1647945601.jpg?format=1000w" alt="Fresh Juice" class="card-img-top">
+                            <div class="card-body">
+                                <h5 class="card-title">Fresh Orange Juice</h5>
+                                <p class="card-text text-muted">Freshly squeezed orange juice, served chilled.</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price">$3.75</span>
+                                    <button class="btn btn-primary add-to-cart" data-item="Fresh Orange Juice" data-price="3.75">
+                                        <i class="fas fa-cart-plus"></i> Add to Cart
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5><i class="fas fa-coffee me-2"></i>Velvet Brew</h5>
+                    <p class="text-muted">Artisanal Coffee Experience</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="about.html" class="text-muted text-decoration-none">About Us</a></li>
+                        <li><a href="menu.html" class="text-muted text-decoration-none">Menu</a></li>
+                        <li><a href="contact.html" class="text-muted text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h5>Follow Us</h5>
+                    <div class="social-links">
+                        <a href="#" class="text-white me-3"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="bg-secondary">
+            <div class="text-center">
+                <p class="mb-0">&copy; 2024 Velvet Brew. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button id="backToTop" class="btn btn-primary back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <div class="toast-container position-fixed bottom-0 end-0 p-3"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
